@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Tuyu</title>
-<meta name="description" content="You can use Tuyu without an account. Searches, saved words and review scheduling run on your device. Tuyu does not send your learning history to the developer.">
+<meta name="description" content="You can search and review words on your device without a Tuyu account. When iCloud is available, Tuyu can sync your progress across devices. The developer cannot read your private iCloud records.">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -13,9 +13,9 @@
 <main>
 <nav class="tabs" aria-label="Pages"><a href="support-en.html" lang="en" hreflang="en">Support</a><a href="privacy-en.html" lang="en" hreflang="en" aria-current="page">Privacy Policy</a></nav>
 <h1>Privacy Policy</h1>
-<time datetime="2026-12-24">Updated December 24, 2026</time>
-<p class="intro">You can use Tuyu without an account. Searches, saved words and review scheduling run on your device. Tuyu does not send your learning history to the developer.</p>
-<section><h2>What stays on your device</h2>
+<time datetime="2026-12-25">Updated December 25, 2026</time>
+<p class="intro">You can search and review words on your device without a Tuyu account. When iCloud is available, Tuyu can sync your progress across devices. The developer cannot read your private iCloud records.</p>
+<section><h2>What Tuyu saves on your device</h2>
 <p>Tuyu remembers your language choices, audio speed, translation and pinyin preferences. It also saves your last scene, selected word, zoom level and position so you can pick up where you left off. Searches run locally. Tuyu does not save a search history. This version does not send searches, saved words, review records or device identifiers to the developer or advertisers.</p>
 <p>For each language you study, Tuyu stores your cards, their pause status and review schedule. When you rate a card, Tuyu logs the entry, time and rating to keep track of your reviews and plan future sessions.</p>
 </section>
@@ -23,15 +23,23 @@
 <p>Tuyu plays a bundled recording when available. For other entries, it passes the text to your device’s speech synthesizer. Tuyu does not record you or need access to your microphone, camera, photos, contacts or location.</p>
 <p>This version has no ads or third-party behavioral analytics. Tuyu does not track you across apps or websites or sell your learning data. Apple handles system voices, device backups and system diagnostics according to your settings and its privacy policy.</p>
 </section>
+<section><h2>How iCloud sync works</h2>
+<p>Tuyu uses Apple’s CloudKit to sync data through the private database of your current iCloud account. This includes languages, learning preferences, scene positions, words you save or remove, pauses, resumptions, ratings and review history. Tuyu keeps a hash of the account identifier on your device to keep accounts separate.</p>
+<p>Sync runs automatically. If you have local changes waiting to upload when you first connect, Tuyu asks before merging them. Offline changes stay on your device until Tuyu can retry. Check progress in Settings → Learning data → iCloud &amp; backup.</p>
+</section>
+<section><h2>Backup files and purchases</h2>
+<p>Exported JSON files contain learning records and preferences in plain text. Anyone with access to a file can read it. Choose a secure location. Imported records merge with local records and may then sync to iCloud.</p>
+<p>Backups exclude purchases. In versions that offer a one-time purchase, Apple processes payment. Tuyu uses StoreKit to verify and restore access on your device. Tuyu does not send payment details or transaction receipts to the developer.</p>
+</section>
 <section><h2>Keeping and deleting your data</h2>
-<p>Change your language and preferences in the sidebar. Tap a saved word’s save button again to remove its card and schedule. Earlier review logs remain on the device and do not expire automatically.</p>
-<p>To erase all local Tuyu data, open Settings, then General and iPhone Storage or iPad Storage. Select Tuyu and choose Delete App. Offload App keeps your data. Delete the app only if you are prepared to lose your progress. The developer cannot restore it.</p>
-<p>Tuyu has no built-in cloud sync or separate backup. Your device backups may include app data. Deleting the app may leave existing backups intact. Manage those copies separately with your backup service or on the device used for backups.</p>
+<p>Removing a word deletes its card and schedule. The removal syncs across devices. Previous reviews remain in your history and do not expire automatically.</p>
+<p>In your device’s Settings, open General, then iPhone Storage or iPad Storage and select Tuyu. Delete App removes local app data. Offload App keeps it. You may lose unsynced changes if you have no backup.</p>
+<p>Deleting Tuyu leaves iCloud records, device backups and exported files intact. Manage these copies separately in iCloud storage, your device backup settings and the folder where you saved the files. Synced records may return when you reinstall Tuyu with the same iCloud account.</p>
 </section>
 <section><h2>Email and website visits</h2>
 <p>If you email the developer, your email address, message and any attachments are used to reply and troubleshoot. Email providers process the correspondence. Please leave out passwords, database files and unrelated personal information.</p>
 <p>The developer keeps correspondence only as long as needed to resolve the request, follow up or meet legal obligations, then deletes it. You can use the address below to request access to, correction of or deletion of personal information in correspondence. The developer cannot access or change local learning records remotely.</p>
-<p>When you visit this page, the web host may process your IP address, browser information and access time to deliver and secure the site. This page uses no analytics scripts or advertising trackers.</p>
+<p>When you visit this page, the web host GitHub Pages may process your IP address, browser information and access time to deliver and secure the site. This page uses no analytics scripts or advertising trackers.</p>
 </section>
 <section><h2>Updates and privacy requests</h2>
 <p>We will update this page and its date if our data practices change. Contact the developer below with questions or to exercise your privacy rights.</p>
